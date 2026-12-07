@@ -1,0 +1,25 @@
+subset,metric,term,HC3_F,HC3_p
+all_profiles,handshake_time_ms,"C(algorithm, Sum)",14.045063824705592,8.498265938868215e-07
+all_profiles,handshake_time_ms,"C(scenario, Sum)",14226553.21473824,0.0
+all_profiles,handshake_time_ms,"C(algorithm, Sum):C(scenario, Sum)",15458.66688284444,0.0
+all_profiles,cpu_time_ms,"C(algorithm, Sum)",565.2345807298713,2.3213283373590203e-208
+all_profiles,cpu_time_ms,"C(scenario, Sum)",1414.3983308296934,0.0
+all_profiles,cpu_time_ms,"C(algorithm, Sum):C(scenario, Sum)",112.1012528031147,0.0
+all_profiles,memory_peak_mb,"C(algorithm, Sum)",22021.95073183288,0.0
+all_profiles,memory_peak_mb,"C(scenario, Sum)",29.082803753095174,1.3527330154971753e-95
+all_profiles,memory_peak_mb,"C(algorithm, Sum):C(scenario, Sum)",69.45207358300397,0.0
+all_profiles,unique_tcp_payload_bytes,"C(algorithm, Sum)",64739555.53376361,0.0
+all_profiles,unique_tcp_payload_bytes,"C(scenario, Sum)",2.104304026768945,0.0034481551750176432
+all_profiles,unique_tcp_payload_bytes,"C(algorithm, Sum):C(scenario, Sum)",1.1351171233774968,0.26697232911098323
+TLS13_only,handshake_time_ms,"C(algorithm, Sum)",1.132292496073993,0.2874184174241609
+TLS13_only,handshake_time_ms,"C(scenario, Sum)",11139146.716688469,0.0
+TLS13_only,handshake_time_ms,"C(algorithm, Sum):C(scenario, Sum)",7.290592957937369,2.1262613102872094e-19
+TLS13_only,cpu_time_ms,"C(algorithm, Sum)",852.1037552950919,9.191041479292333e-156
+TLS13_only,cpu_time_ms,"C(scenario, Sum)",901.7447129774057,0.0
+TLS13_only,cpu_time_ms,"C(algorithm, Sum):C(scenario, Sum)",168.09955189977902,0.0
+TLS13_only,memory_peak_mb,"C(algorithm, Sum)",5024.721160086826,0.0
+TLS13_only,memory_peak_mb,"C(scenario, Sum)",23.416763529926737,1.301803893868484e-73
+TLS13_only,memory_peak_mb,"C(algorithm, Sum):C(scenario, Sum)",104.40980169177358,3.483165659322209e-280
+TLS13_only,unique_tcp_payload_bytes,"C(algorithm, Sum)",25387529.66566552,0.0
+TLS13_only,unique_tcp_payload_bytes,"C(scenario, Sum)",1.7955436630188741,0.018539786056736066
+TLS13_only,unique_tcp_payload_bytes,"C(algorithm, Sum):C(scenario, Sum)",0.8731561501547557,0.6175086370247758

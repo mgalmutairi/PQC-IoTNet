@@ -1,0 +1,3 @@
+comparison,loss_percent,mlkem_success,mlkem_failure,comparator_success,comparator_failure,p_two_sided
+ML-KEM-768 vs ECC-P256,10,247,3,246,4,1.0
+ML-KEM-768 vs RSA-2048,10,247,3,250,0,0.24849699398797592

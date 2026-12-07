@@ -1,0 +1,7 @@
+algorithm=ECC-P256
+mode=full
+seed=768
+first_client_port=23859
+expected_trials=1000
+connect_timeout=10
+connack_timeout=10
