@@ -1,0 +1,23 @@
+openssl_conf = openssl_init
+
+[openssl_init]
+providers = provider_sect
+ssl_conf = ssl_sect
+
+[provider_sect]
+default = default_sect
+oqsprovider = oqs_provider_sect
+
+[default_sect]
+activate = 1
+
+[oqs_provider_sect]
+activate = 1
+
+[ssl_sect]
+system_default = tls_defaults
+
+[tls_defaults]
+MinProtocol = TLSv1.2
+MaxProtocol = TLSv1.2
+CipherString = AES256-GCM-SHA384
